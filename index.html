@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=VT323&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <title>Portifólio</title>
+  </head>
+  <body>
+    <header id="header" class="header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <div class="logo-img">
+            <a class="navbar-brand" href="#">
+              <img src="images/logo.png" alt="logo" />
+            </a>
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#header">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about-me">Sobre Mim</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#projects">Projetos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="#education"
+                  >Formação</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contato</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!-- Talking about me -->
+      <section class="hero-section">
+        <!-- <div class="paper-plane">
+          <img src="images/plane-icon.png" alt="avião de papel" />
+        </div> -->
+        <div class="hero-section-info">
+          <h1>Jhonatan Nascimento</h1>
+          <h2>Desenvolvedor Front-end</h2>
+          <a href="linkedin"></a>
+          <a href="github"></a>
+          <p>
+            Transforme ideias em expreriências digitais interativas e seguras
+          </p>
+        </div>
+      </section>
+
+      <!-- Talking about me -->
+      <section id="about-me" class="about-me">
+        <h2>Sobre Mim</h2>
+        <p>
+          Sou desenvolvedor front-end em formação, com experiência em projetos
+          acadêmicos e pessoais, além de 9 anos de atuação em controle de
+          tráfego aéreo. Atualmente estudo Engenharia de Computação na UTFPR e
+          tenho foco em criar aplicações web modernas, escaláveis e com atenção
+          à experiência do usuário.
+        </p>
+
+        <div class="tech">
+          <div class="tech-logo">
+            <img src="images/html.png" alt="HTML5" />
+            <p>HTML5</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/css3.png" alt="CSS3" />
+            <p>CSS3</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/js.png" alt="JavaScript" />
+            <p>JavaScript</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/bootstrap.png" alt="Bootstrap" />
+            <p>Bootstrap</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/ts.png" alt="TypeScript" />
+            <p>TypeScript</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/react.png" alt="React.js" />
+            <p>React.js</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/tailwind.png" alt="Tailwind CSS" />
+            <p>Tailwind CSS</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/styled-components.png" alt="Styled-Components" />
+            <p>Styled-Components</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/node.png" alt="Node.js" />
+            <p>Node.js</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/express.png" alt="Express" />
+            <p>Express</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/api.png" alt="API" />
+            <p>API</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/mongodb.png" alt="MongoDB" />
+            <p>MongoDB</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/postgresql.png" alt="PostgreSQL" />
+            <p>PostgreSQL</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/postman.png" alt="Postman" />
+            <p>Postman</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/github.png" alt="Github" />
+            <p>Github</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/jquery.png" alt="jQuery" />
+            <p>jQuery</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/ejs.png" alt="EJS" />
+            <p>EJS</p>
+          </div>
+          <div class="tech-logo">
+            <img src="images/pug.png" alt="PUG" />
+            <p>PUG</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Talking about my projects -->
+      <section id="projects" class="projects">
+        <h2>Projetos</h2>
+        <div class="project-content">
+          <div class="project-content-img project-content-img-first">
+            <img src="images/chatbot.png" alt="" />
+          </div>
+          <div class="project-content-text project-content-text-first">
+            <h2>Panther Dust</h2>
+            <h3>
+              Chatbot interativo focado em Counter-Strike e no time de CS da
+              FURIA!🔥
+            </h3>
+            <p>
+              Desenvolvido como parte de um desafio de experiência
+              conversacional, o bot interage de forma natural com fãs da FURIA,
+              mantendo o clima gamer e o foco no time. A IA é ajustada para
+              saudar apenas na primeira interação e responder com bom humor a
+              perguntas fora de contexto, sempre mantendo o foco em CS e na
+              FURIA.
+            </p>
+            <a target="_blank" href="https://panther-dust.onrender.com/"
+              >Teste Aqui</a
+            >
+          </div>
+        </div>
+        <div class="project-content">
+          <div class="project-content-text project-content-text-second">
+            <h2>Game Stop Timer</h2>
+            <p>
+              Desenvolvido como parte do curso "React - The Complete Guide 2025"
+              da Udemy, este jogo desafia o usuário a parar o cronômetro no
+              momento exato, sem saber quanto tempo passou.
+            </p>
+            <a target="_blank" href="https://game-stop-timer.vercel.app/"
+              >Teste Aqui</a
+            >
+          </div>
+          <div class="project-content-img project-content-img-second">
+            <img
+              src="images/game.png"
+              alt="jogo pra acertar o cronômetro no momento exato"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Talking about my formation -->
+      <section id="education" class="education">
+        <h2>Formação</h2>
+        <h3>Jun/2025 - Jun/2030 - UTFPR Curitiba</h3>
+        <h3>Cursando Engenharia de Computação</h3>
+        <p></p>
+      </section>
+
+      <!-- Telling how to contact me -->
+      <section id="contact" class="contact">
+        <h2>Contato</h2>
+        <p>Vamos conversar?</p>
+        <div class="contact-links">
+          <div class="contact-img">
+            <a
+              target="_blank"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=jnascimento.2021@alunos.utfpr.edu.br&su=Contato sobre trabalho&body=Olá tudo bem?"
+            >
+              <img src="images/email.png" alt="Email" />
+              <p class="contact-text">Email</p>
+            </a>
+          </div>
+          <div class="contact-img">
+            <a
+              target="_blank"
+              href="https://www.linkedin.com/in/jhonatan-nascimento-5590b72a4/"
+            >
+              <img src="images/linkedin.png" alt="Linkedin" />
+              <p>Linkedin</p>
+            </a>
+          </div>
+          <div class="contact-img">
+            <a target="_blank" href="https://github.com/jNascimentoCW">
+              <img src="images/github.png" alt="Github" />
+              <p>Github</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>2025 © Jhonatan Nascimento - Todos os direitos</p>
+      <p>Criado na oficina PET-CoCE da UTFPR</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
